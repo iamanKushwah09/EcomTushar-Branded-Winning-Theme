@@ -4,6 +4,7 @@
     assign groups = collections
   endif
 -%}
+{%- assign displayed = 0 -%}
 {%- capture links -%}
   {%- for group in groups -%}
     {%- if group.all_products_count > 0 and group.handle != 'frontpage' and group.handle != 'all' -%}
@@ -16,7 +17,8 @@
           <span>{{ group.title | escape }}</span><i aria-hidden="true">↗</i>
         </a>
       </li>
-      {%- increment directory_count -%}
+      {%- assign displayed = displayed | plus: 1 -%}
+      {%- if displayed == 6 -%}{%- break -%}{%- endif -%}
     {%- endif -%}
   {%- endfor -%}
 {%- endcapture -%}

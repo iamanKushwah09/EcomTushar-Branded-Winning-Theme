@@ -24,11 +24,8 @@
           "settings": {}
         },
         "text_dVrh8a": {
-          "type": "text",
-          "settings": {
-            "text": "⭐️⭐️⭐️⭐️⭐️ (100+)",
-            "text_style": "body"
-          }
+          "settings": {},
+          "type": "rating"
         },
         "price": {
           "type": "price",
@@ -111,10 +108,10 @@
         "media_size": "medium",
         "constrain_to_viewport": true,
         "media_fit": "contain",
-        "gallery_layout": "stacked",
+        "gallery_layout": "thumbnail",
         "media_position": "left",
         "image_zoom": "lightbox",
-        "mobile_thumbnails": "hide",
+        "mobile_thumbnails": "show",
         "hide_variants": false,
         "enable_video_looping": false,
         "padding_top": 24,
@@ -129,7 +126,7 @@
         "products_to_show": 4,
         "columns_desktop": 4,
         "color_scheme": "scheme-1",
-        "image_ratio": "adapt",
+        "image_ratio": "square",
         "image_shape": "default",
         "show_secondary_image": false,
         "show_vendor": false,
