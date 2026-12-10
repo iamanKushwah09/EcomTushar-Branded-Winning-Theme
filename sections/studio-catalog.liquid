@@ -1,0 +1,33 @@
+{%- liquid
+  assign selection = section.settings.collection | default: collections.all
+  assign catalog_url = selection.url | default: routes.all_products_collection_url
+-%}
+{%- if selection.products.size > 0 or request.design_mode -%}
+  {{ 'component-card.css' | asset_url | stylesheet_tag }}
+  {{ 'component-price.css' | asset_url | stylesheet_tag }}
+  <section class="studio-catalog page-width">
+    <div class="studio-catalog__header">
+      <h2>{{ section.settings.title | escape }}</h2>
+      <a href="{{ catalog_url }}">{{ section.settings.link_label | escape }} <span aria-hidden="true">↗</span></a>
+    </div>
+    <ul class="studio-grid list-unstyled" role="list">
+      {%- for item in selection.products limit: section.settings.limit -%}
+        <li>{% render 'card-product', card_product: item, media_aspect_ratio: 'square', show_secondary_image: true, section_id: section.id %}</li>
+      {%- else -%}
+        <li>Select a collection with published products to preview this section.</li>
+      {%- endfor -%}
+    </ul>
+  </section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Editorial product grid",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Heading", "default": "The everyday edit" },
+    { "type": "collection", "id": "collection", "label": "Collection", "info": "Defaults to the store catalog." },
+    { "type": "range", "id": "limit", "min": 2, "max": 12, "step": 1, "default": 4, "label": "Products to show" },
+    { "type": "text", "id": "link_label", "label": "Collection link label", "default": "Shop all" }
+  ],
+  "presets": [{ "name": "Editorial product grid" }]
+}
+{% endschema %}

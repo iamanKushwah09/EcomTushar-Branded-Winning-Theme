@@ -1,0 +1,40 @@
+{%- liquid
+  assign groups = section.settings.groups
+  if groups == blank
+    assign groups = collections
+  endif
+-%}
+{%- capture links -%}
+  {%- for group in groups -%}
+    {%- if group.all_products_count > 0 and group.handle != 'frontpage' and group.handle != 'all' -%}
+      <li>
+        <a href="{{ group.url }}">
+          {%- assign preview_image = group.featured_image -%}
+          {%- if preview_image != blank -%}
+            {{ preview_image | image_url: width: 180 | image_tag: widths: '90, 180', sizes: '80px', loading: 'lazy', alt: '' }}
+          {%- endif -%}
+          <span>{{ group.title | escape }}</span><i aria-hidden="true">↗</i>
+        </a>
+      </li>
+      {%- increment directory_count -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if links != blank -%}
+  <section class="studio-directory">
+    <div class="page-width">
+      <h2>{{ section.settings.heading | escape }}</h2>
+      <ul class="list-unstyled" role="list">{{ links }}</ul>
+    </div>
+  </section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Collection directory",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop by collection" },
+    { "type": "collection_list", "id": "groups", "label": "Collections", "limit": 6 }
+  ],
+  "presets": [{ "name": "Collection directory" }]
+}
+{% endschema %}

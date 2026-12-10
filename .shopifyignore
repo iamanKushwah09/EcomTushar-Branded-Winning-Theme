@@ -1,0 +1,9 @@
+# Ignore local/git files when pushing or running shopify theme dev
+.git/
+.gitignore
+.shopifyignore
+README.md
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db

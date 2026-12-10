@@ -1,0 +1,147 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "text_dVrh8a": {
+          "type": "text",
+          "settings": {
+            "text": "⭐️⭐️⭐️⭐️⭐️ (100+)",
+            "text_style": "body"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "text_yHJWTR": {
+          "type": "text",
+          "settings": {
+            "text": "FREE Shipping available! 🚚",
+            "text_style": "body"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "collapsible_tab_gyCABQ": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Quality assurance",
+            "icon": "check_mark",
+            "content": "<p>Every order undergoes a rigorous quality and assurance check before being shipped out. We pride ourselves on delivering premium quality accessories that you will absolutely love.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_3UdT3d": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping",
+            "icon": "truck",
+            "content": "<p>All orders come with <strong>FREE SHIPPING</strong> are processed within 48 hours.</p><p><strong>Our shipping times are as follows:</strong></p><p>USA, UK, Canada, Australia: 7-21 days<br/><em>(depending on inventory availability)</em></p><p>Rest of the World: 10-25 days<br/><em>(depending on inventory availability)</em></p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_nQbNcF": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Moneyback guarantee",
+            "icon": "price_tag",
+            "content": "<p>All orders come with a 30-day moneyback guarantee. Please get in touch with our support team via email for returns.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "text_dVrh8a",
+        "price",
+        "text_yHJWTR",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "collapsible_tab_gyCABQ",
+        "collapsible_tab_3UdT3d",
+        "collapsible_tab_nQbNcF"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products"
+  ]
+}
